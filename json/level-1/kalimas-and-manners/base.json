@@ -1,0 +1,1402 @@
+{
+  "level": 1,
+  "chapter": "Kalimas and Manners",
+  "type": "base",
+  "ageless": true,
+  "description": "Ageless base structure. Age-based JSONs will be added as sibling files.",
+  "pageCount": 38,
+  "pages": [
+    {
+      "page": 1,
+      "title": "I Am a Muslim: Islam Is My Religion (Condensed)",
+      "points": [
+        {
+          "description": "Muslim: submission to Allah",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Not mere identity",
+          "topic": "Identity"
+        },
+        {
+          "description": "Tawheed and Shahadah foundation",
+          "topic": "Foundation"
+        },
+        {
+          "description": "Five pillars Hadith Jibreel",
+          "topic": "Pillars"
+        },
+        {
+          "description": "Moral responsibilities daily",
+          "topic": "Duties"
+        },
+        {
+          "description": "Personal, family, social life",
+          "topic": "Life"
+        },
+        {
+          "description": "Qur'an, Sunnah: true sources",
+          "topic": "Sources"
+        },
+        {
+          "description": "Continuous self-improvement",
+          "topic": "Growth"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "title": "Meaning of “Allah Made Me”",
+      "points": [
+        {
+          "description": "Allah created every human",
+          "topic": "Creation"
+        },
+        {
+          "description": "Tawheed in Rububiyyah",
+          "topic": "Tawheed"
+        },
+        {
+          "description": "Created best form",
+          "topic": "Design"
+        },
+        {
+          "description": "Life: worship, test",
+          "topic": "Purpose"
+        },
+        {
+          "description": "Accountability Hereafter",
+          "topic": "Hereafter"
+        },
+        {
+          "description": "Gifts build humility, gratitude",
+          "topic": "Gratitude"
+        },
+        {
+          "description": "Use abilities pleasing Allah",
+          "topic": "Duty"
+        },
+        {
+          "description": "Patience through meaningful test",
+          "topic": "Patience"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "title": "Allah as the Creator and the Meaning of Saying SubhanAllah",
+      "points": [
+        {
+          "description": "Allah sole Creator",
+          "topic": "Creator"
+        },
+        {
+          "description": "Al-Khaliq: from nothing",
+          "topic": "AlKhaliq"
+        },
+        {
+          "description": "Creation designed, not random",
+          "topic": "Design"
+        },
+        {
+          "description": "Nature: signs of Allah",
+          "topic": "Signs"
+        },
+        {
+          "description": "SubhanAllah: glory be Allah",
+          "topic": "SubhanAllah"
+        },
+        {
+          "description": "Beauty becomes worship",
+          "topic": "Worship"
+        },
+        {
+          "description": "Reflection builds gratitude",
+          "topic": "Reflection"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "title": "Allah Al-Khaliq: The Creator of Everything",
+      "points": [
+        {
+          "description": "Al-Khaliq: The Creator",
+          "topic": "AlKhaliq"
+        },
+        {
+          "description": "Creates without help or material",
+          "topic": "Power"
+        },
+        {
+          "description": "Humans depend fully",
+          "topic": "Dependence"
+        },
+        {
+          "description": "Nature ordered by will",
+          "topic": "Nature"
+        },
+        {
+          "description": "SubhanAllah recognition of perfection",
+          "topic": "SubhanAllah"
+        },
+        {
+          "description": "Reflection increases awareness",
+          "topic": "Reflection"
+        },
+        {
+          "description": "Remember Creator always",
+          "topic": "Remembrance"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "title": "Allah as Al-Razzaq (The Provider)",
+      "points": [
+        {
+          "description": "Al-Razzaq: continuous provider",
+          "topic": "AlRazzaq"
+        },
+        {
+          "description": "Provision: food, health, knowledge",
+          "topic": "Provision"
+        },
+        {
+          "description": "Qur'an guarantees sustenance",
+          "topic": "Quran"
+        },
+        {
+          "description": "Recognizing builds trust, reduces anxiety",
+          "topic": "Trust"
+        },
+        {
+          "description": "Gratitude increases blessings",
+          "topic": "Gratitude"
+        },
+        {
+          "description": "Effort without greed",
+          "topic": "Effort"
+        },
+        {
+          "description": "Trust Allah, work halal",
+          "topic": "Reliance"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "title": "Allah as the Giver of Food and Sustenance",
+      "points": [
+        {
+          "description": "Food: blessing from Allah",
+          "topic": "Blessing"
+        },
+        {
+          "description": "Rain, crops: divine signs",
+          "topic": "Signs"
+        },
+        {
+          "description": "Fruits, grains, milk provided",
+          "topic": "Variety"
+        },
+        {
+          "description": "Thank Allah after eating",
+          "topic": "Thanks"
+        },
+        {
+          "description": "Moderation, avoid waste",
+          "topic": "Moderation"
+        },
+        {
+          "description": "Food enables worship",
+          "topic": "Worship"
+        },
+        {
+          "description": "Begin, end with praise",
+          "topic": "Praise"
+        },
+        {
+          "description": "Share, never waste",
+          "topic": "Sharing"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "title": "Belief in Allah: The One Creator and Sustainer",
+      "points": [
+        {
+          "description": "Allah: only Creator",
+          "topic": "Creator"
+        },
+        {
+          "description": "Self-sufficient, no form",
+          "topic": "Attributes"
+        },
+        {
+          "description": "Eternal, unseen, all-knowing",
+          "topic": "Knowledge"
+        },
+        {
+          "description": "Creation fully dependent",
+          "topic": "Dependence"
+        },
+        {
+          "description": "He gives life, death",
+          "topic": "Power"
+        },
+        {
+          "description": "Mercy greater than anger",
+          "topic": "Mercy"
+        },
+        {
+          "description": "Avoid shirk entirely",
+          "topic": "Shirk"
+        },
+        {
+          "description": "Awareness breeds honesty",
+          "topic": "Awareness"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "title": "Allah as the Greatest Creator",
+      "points": [
+        {
+          "description": "Creates from nothing",
+          "topic": "Power"
+        },
+        {
+          "description": "Humans only rearrange materials",
+          "topic": "Contrast"
+        },
+        {
+          "description": "Perfect, unmatched design",
+          "topic": "Design"
+        },
+        {
+          "description": "Continuously sustains creation",
+          "topic": "Sustenance"
+        },
+        {
+          "description": "Prophet: human, not divine",
+          "topic": "Clarification"
+        },
+        {
+          "description": "Life: purposeful test",
+          "topic": "Test"
+        },
+        {
+          "description": "Reflect, stay grateful",
+          "topic": "Reflection"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "title": "Prophethood in Islam and Hazrat Muhammad ﷺ as the Final Messenger",
+      "points": [
+        {
+          "description": "Nabi receives guidance",
+          "topic": "Nabi"
+        },
+        {
+          "description": "Rasool brings new law",
+          "topic": "Rasool"
+        },
+        {
+          "description": "Every Rasool is Nabi",
+          "topic": "Difference"
+        },
+        {
+          "description": "Muhammad: Seal of Prophets",
+          "topic": "Finality"
+        },
+        {
+          "description": "Qur'an, hadith finality proofs",
+          "topic": "Evidence"
+        },
+        {
+          "description": "Earlier prophets confirmed completed",
+          "topic": "Previous"
+        },
+        {
+          "description": "Reject new prophethood claims",
+          "topic": "Warning"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "title": "Divine Books in Islam and the Qur’an as the Final Revelation",
+      "points": [
+        {
+          "description": "Books revealed via Jibreel",
+          "topic": "Revelation"
+        },
+        {
+          "description": "Tawrah, Zabur, Injeel",
+          "topic": "Scriptures"
+        },
+        {
+          "description": "Guide worship, morality",
+          "topic": "Purpose"
+        },
+        {
+          "description": "Earlier books altered",
+          "topic": "Alteration"
+        },
+        {
+          "description": "Qur'an confirms, corrects",
+          "topic": "Confirmation"
+        },
+        {
+          "description": "Final universal revelation",
+          "topic": "Finality"
+        },
+        {
+          "description": "Guaranteed preservation",
+          "topic": "Preservation"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "title": "The Holy Qur’an: The Final Revelation of Allah",
+      "points": [
+        {
+          "description": "Final book for humanity",
+          "topic": "Finality"
+        },
+        {
+          "description": "Revealed 23 years, Jibreel",
+          "topic": "Revelation"
+        },
+        {
+          "description": "Arabic, 114 surahs",
+          "topic": "Structure"
+        },
+        {
+          "description": "Calls to Tawheed",
+          "topic": "Message"
+        },
+        {
+          "description": "Protected from alteration",
+          "topic": "Preservation"
+        },
+        {
+          "description": "Memorized, written worldwide",
+          "topic": "Spread"
+        },
+        {
+          "description": "Confirms earlier scriptures",
+          "topic": "Previous"
+        },
+        {
+          "description": "Translation not the Qur'an",
+          "topic": "Clarification"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "title": "Respect and Proper Etiquette of the Holy Qur’an",
+      "points": [
+        {
+          "description": "Speech of Allah",
+          "topic": "Status"
+        },
+        {
+          "description": "Keep clean, elevated",
+          "topic": "Handling"
+        },
+        {
+          "description": "Wudu before touching",
+          "topic": "Wudu"
+        },
+        {
+          "description": "Daily recitation habit",
+          "topic": "Recitation"
+        },
+        {
+          "description": "Apply its teachings",
+          "topic": "Practice"
+        },
+        {
+          "description": "Learn and teach",
+          "topic": "Learning"
+        },
+        {
+          "description": "Handle with care",
+          "topic": "Care"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "title": "Islamic Etiquette of Eating: Cleanliness and Saying Bismillah",
+      "points": [
+        {
+          "description": "Eating as worship",
+          "topic": "Worship"
+        },
+        {
+          "description": "Wash hands before meals",
+          "topic": "Hygiene"
+        },
+        {
+          "description": "Cleanliness protects health",
+          "topic": "Health"
+        },
+        {
+          "description": "Bismillah before eating",
+          "topic": "Bismillah"
+        },
+        {
+          "description": "Shaytan excluded by name",
+          "topic": "Shaytan"
+        },
+        {
+          "description": "Forgotten: say phrase",
+          "topic": "Forgetfulness"
+        },
+        {
+          "description": "Barakah in food",
+          "topic": "Barakah"
+        },
+        {
+          "description": "Teach children habits",
+          "topic": "Children"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "title": "Saying Sorry",
+      "points": [
+        {
+          "description": "Admit mistake, feel regret",
+          "topic": "Regret"
+        },
+        {
+          "description": "Honesty, humility manners",
+          "topic": "Character"
+        },
+        {
+          "description": "Allah loves repentance",
+          "topic": "Repentance"
+        },
+        {
+          "description": "Prophet sought forgiveness",
+          "topic": "Sunnah"
+        },
+        {
+          "description": "Sincere: no excuses",
+          "topic": "Sincerity"
+        },
+        {
+          "description": "Correct harm, don't repeat",
+          "topic": "Amends"
+        },
+        {
+          "description": "Builds trust, respect",
+          "topic": "Benefit"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "title": "Alhamdulillah: Meaning, Usage, and Everyday Practice in Islam",
+      "points": [
+        {
+          "description": "All praise belongs Allah",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Opens Surah Al-Fatihah",
+          "topic": "Quran"
+        },
+        {
+          "description": "Gratitude increases blessings",
+          "topic": "Virtue"
+        },
+        {
+          "description": "After eating thanks",
+          "topic": "Eating"
+        },
+        {
+          "description": "Success, health, safety",
+          "topic": "Situations"
+        },
+        {
+          "description": "Morning and night",
+          "topic": "Routine"
+        },
+        {
+          "description": "Others' blessings, no jealousy",
+          "topic": "Contentment"
+        },
+        {
+          "description": "Say with meaning",
+          "topic": "Sincerity"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "title": "JazakAllah: Meaning, Importance, and Islamic Etiquette of Gratitude",
+      "points": [
+        {
+          "description": "May Allah reward you",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Gratitude to people",
+          "topic": "Gratitude"
+        },
+        {
+          "description": "Part of thanking Allah",
+          "topic": "Virtue"
+        },
+        {
+          "description": "Hadith: Abu Dawood",
+          "topic": "Hadith"
+        },
+        {
+          "description": "Dua, not phrase",
+          "topic": "Dua"
+        },
+        {
+          "description": "Best: JazakAllahu Khayran",
+          "topic": "Usage"
+        },
+        {
+          "description": "Say when helped",
+          "topic": "Timing"
+        },
+        {
+          "description": "Teach children regularly",
+          "topic": "Children"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "title": "Salah (Namaz): Meaning, Purpose, and Importance in Islam",
+      "points": [
+        {
+          "description": "Direct communication with Allah",
+          "topic": "Purpose"
+        },
+        {
+          "description": "Second pillar, five daily",
+          "topic": "Pillar"
+        },
+        {
+          "description": "Prevents sin, brings peace",
+          "topic": "Benefit"
+        },
+        {
+          "description": "First deed questioned",
+          "topic": "Judgment"
+        },
+        {
+          "description": "Structure: stand, bow, prostrate",
+          "topic": "Structure"
+        },
+        {
+          "description": "Ends Tashahhud, Salam",
+          "topic": "Tashahhud"
+        },
+        {
+          "description": "Regular builds discipline",
+          "topic": "Discipline"
+        },
+        {
+          "description": "Teach children early",
+          "topic": "Children"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "title": "Kalima Tayyibah and the Foundation of Islamic Belief",
+      "points": [
+        {
+          "description": "La ilaha illallah Muhammadur Rasulullah",
+          "topic": "Kalima"
+        },
+        {
+          "description": "Only Allah worthy worship",
+          "topic": "Tawheed"
+        },
+        {
+          "description": "Entry into Islam",
+          "topic": "Entry"
+        },
+        {
+          "description": "Iman: five beliefs",
+          "topic": "Iman"
+        },
+        {
+          "description": "Tayyibah: pure belief",
+          "topic": "Tayyibah"
+        },
+        {
+          "description": "Best remembrance, forgiveness",
+          "topic": "Virtue"
+        },
+        {
+          "description": "Reflect in actions",
+          "topic": "Practice"
+        },
+        {
+          "description": "Good habits support worship",
+          "topic": "Habits"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "title": "Shahada (Second Kalima): Meaning, Evidence, and Importance in Islam",
+      "points": [
+        {
+          "description": "Bearing witness to faith",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Allah One, Muhammad Messenger",
+          "topic": "Message"
+        },
+        {
+          "description": "Tawheed clearest expression",
+          "topic": "Tawheed"
+        },
+        {
+          "description": "Rasool, Nabi meanings",
+          "topic": "Titles"
+        },
+        {
+          "description": "First pillar of Islam",
+          "topic": "Pillar"
+        },
+        {
+          "description": "After wudu: Paradise gates",
+          "topic": "Hadith"
+        },
+        {
+          "description": "Strengthen faith, remove doubts",
+          "topic": "Benefit"
+        },
+        {
+          "description": "Live it, not speak",
+          "topic": "Practice"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "title": "Belief in Angels in Islam: Nature, Purpose, and Understanding",
+      "points": [
+        {
+          "description": "Part of Iman",
+          "topic": "Iman"
+        },
+        {
+          "description": "Unseen world, real",
+          "topic": "Ghayb"
+        },
+        {
+          "description": "Created from light",
+          "topic": "Creation"
+        },
+        {
+          "description": "Never disobey Allah",
+          "topic": "Obedience"
+        },
+        {
+          "description": "Jibreel, Mikaeel, Israfeel duties",
+          "topic": "Duties"
+        },
+        {
+          "description": "Wahi: revelation carrier",
+          "topic": "Wahi"
+        },
+        {
+          "description": "Record deeds",
+          "topic": "Recording"
+        },
+        {
+          "description": "Not divine or gendered",
+          "topic": "Clarification"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "title": "Sunnah of Drinking: Islamic Etiquettes, Manners, and Wisdom",
+      "points": [
+        {
+          "description": "Water: blessing, mercy",
+          "topic": "Water"
+        },
+        {
+          "description": "Bismillah before, Alhamdulillah after",
+          "topic": "Bismillah"
+        },
+        {
+          "description": "Right hand only",
+          "topic": "Hand"
+        },
+        {
+          "description": "Sit while drinking",
+          "topic": "Posture"
+        },
+        {
+          "description": "Never blow drinks",
+          "topic": "Hygiene"
+        },
+        {
+          "description": "Three sips moderation",
+          "topic": "Moderation"
+        },
+        {
+          "description": "Milk dua",
+          "topic": "Dua"
+        },
+        {
+          "description": "Never waste water",
+          "topic": "Waste"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "title": "Important Prophets in Islam: Their Role, Message, and Lessons",
+      "points": [
+        {
+          "description": "All prophets: one message",
+          "topic": "Message"
+        },
+        {
+          "description": "Adam: first prophet",
+          "topic": "Adam"
+        },
+        {
+          "description": "Nuh: patient calling",
+          "topic": "Nuh"
+        },
+        {
+          "description": "Ibrahim: broke idols",
+          "topic": "Ibrahim"
+        },
+        {
+          "description": "Ismail: obedience, Kaaba",
+          "topic": "Ismail"
+        },
+        {
+          "description": "Musa: faced Pharaoh",
+          "topic": "Musa"
+        },
+        {
+          "description": "Isa: miracles, not divine",
+          "topic": "Isa"
+        },
+        {
+          "description": "Yusuf: forgiveness after betrayal",
+          "topic": "Yusuf"
+        },
+        {
+          "description": "Ayyub: endurance in illness",
+          "topic": "Ayyub"
+        },
+        {
+          "description": "Dawud, Sulayman: justice, wisdom",
+          "topic": "Rulers"
+        },
+        {
+          "description": "Yunus: repentance, mercy",
+          "topic": "Yunus"
+        },
+        {
+          "description": "Zakariyya: dua power",
+          "topic": "Zakariyya"
+        },
+        {
+          "description": "Muhammad: final prophet",
+          "topic": "Muhammad"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "title": "Prophets of Allah in Islam",
+      "points": [
+        {
+          "description": "Human, not divine",
+          "topic": "Nature"
+        },
+        {
+          "description": "Receive revelation",
+          "topic": "Revelation"
+        },
+        {
+          "description": "Call to Tawheed",
+          "topic": "Message"
+        },
+        {
+          "description": "First Adam, last Muhammad",
+          "topic": "Timeline"
+        },
+        {
+          "description": "Best honored humans",
+          "topic": "Status"
+        },
+        {
+          "description": "Truthful, protected",
+          "topic": "Qualities"
+        },
+        {
+          "description": "Miracles by Allah",
+          "topic": "Miracles"
+        },
+        {
+          "description": "Quran: greatest miracle",
+          "topic": "Miracle"
+        },
+        {
+          "description": "Rejecting one rejects all",
+          "topic": "Belief"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "title": "Our Beloved Prophet Muhammad ﷺ",
+      "points": [
+        {
+          "description": "Last Messenger, all humanity",
+          "topic": "Finality"
+        },
+        {
+          "description": "Both Nabi and Rasool",
+          "topic": "Titles"
+        },
+        {
+          "description": "Seerah: perfect example",
+          "topic": "Seerah"
+        },
+        {
+          "description": "Born Makkah, Quraysh",
+          "topic": "Birth"
+        },
+        {
+          "description": "Father Abdullah, mother Aamina",
+          "topic": "Family"
+        },
+        {
+          "description": "Mercy for all worlds",
+          "topic": "Status"
+        },
+        {
+          "description": "Called to pure Tawheed",
+          "topic": "Message"
+        },
+        {
+          "description": "Honesty, mercy, justice",
+          "topic": "Character"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "title": "Our Beloved Prophet Muhammad ﷺ",
+      "points": [
+        {
+          "description": "Most honored human",
+          "topic": "Status"
+        },
+        {
+          "description": "Leader of prophets",
+          "topic": "Leadership"
+        },
+        {
+          "description": "Love shown by Sunnah",
+          "topic": "Love"
+        },
+        {
+          "description": "Al-Amin: trustworthy",
+          "topic": "Trust"
+        },
+        {
+          "description": "Brought darkness to light",
+          "topic": "Mission"
+        },
+        {
+          "description": "Follow Sunnah daily",
+          "topic": "Following"
+        },
+        {
+          "description": "Learn Seerah, recite Naats",
+          "topic": "Expressions"
+        },
+        {
+          "description": "Perfect role model",
+          "topic": "Example"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "title": "Saying Thanks in Islam (JazākAllāh Khair)",
+      "points": [
+        {
+          "description": "Gratitude to Allah, people",
+          "topic": "Gratitude"
+        },
+        {
+          "description": "Thanks as dua",
+          "topic": "Dua"
+        },
+        {
+          "description": "Best: JazakAllahu Khairan",
+          "topic": "Phrase"
+        },
+        {
+          "description": "May Allah reward you",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Say when helped, gifted",
+          "topic": "Timing"
+        },
+        {
+          "description": "Spreads love, respect",
+          "topic": "Benefit"
+        },
+        {
+          "description": "No gratitude in heart",
+          "topic": "Mistake"
+        },
+        {
+          "description": "Teach children manners",
+          "topic": "Children"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "title": "Good Deeds in Islam: Building a Life of Righteous Actions",
+      "points": [
+        {
+          "description": "Actions pleasing Allah",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Called amal salih",
+          "topic": "Term"
+        },
+        {
+          "description": "Faith needs action",
+          "topic": "Faith"
+        },
+        {
+          "description": "Worship plus good behavior",
+          "topic": "Types"
+        },
+        {
+          "description": "Small consistent deeds valued",
+          "topic": "Consistency"
+        },
+        {
+          "description": "Every deed recorded",
+          "topic": "Record"
+        },
+        {
+          "description": "Intention matters",
+          "topic": "Intent"
+        },
+        {
+          "description": "Closeness to Allah",
+          "topic": "Reward"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "title": "Respect in Islam: A Core Duty of a Muslim",
+      "points": [
+        {
+          "description": "Valuing others' dignity",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Part of akhlaq",
+          "topic": "Akhlaq"
+        },
+        {
+          "description": "Commands good character",
+          "topic": "Teaching"
+        },
+        {
+          "description": "Respect parents greatly",
+          "topic": "Parents"
+        },
+        {
+          "description": "Listen, don't interrupt",
+          "topic": "Listening"
+        },
+        {
+          "description": "Stay calm accepting correction",
+          "topic": "Calmness"
+        },
+        {
+          "description": "Builds trust, reduces conflict",
+          "topic": "Benefit"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "title": "Good Manners and Respect in Islam",
+      "points": [
+        {
+          "description": "Manners part of faith",
+          "topic": "Faith"
+        },
+        {
+          "description": "Best Muslims: best character",
+          "topic": "Hadith"
+        },
+        {
+          "description": "Patience, kindness sunnah",
+          "topic": "Sunnah"
+        },
+        {
+          "description": "Respect parents, elders",
+          "topic": "Respect"
+        },
+        {
+          "description": "Polite speech always",
+          "topic": "Speech"
+        },
+        {
+          "description": "Avoid anger, arguments",
+          "topic": "Anger"
+        },
+        {
+          "description": "Builds peaceful families",
+          "topic": "Benefit"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "title": "Respect for Elders in Islam",
+      "points": [
+        {
+          "description": "Honor and care",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Greet elders first",
+          "topic": "Greeting"
+        },
+        {
+          "description": "Offer seat, help",
+          "topic": "Help"
+        },
+        {
+          "description": "Listen without interrupting",
+          "topic": "Listening"
+        },
+        {
+          "description": "Builds family ties",
+          "topic": "Family"
+        },
+        {
+          "description": "Teaches young humility",
+          "topic": "Youth"
+        },
+        {
+          "description": "Respect, not just parents",
+          "topic": "Scope"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "title": "Manners of Talking in Islam",
+      "points": [
+        {
+          "description": "Speech reflects faith",
+          "topic": "Faith"
+        },
+        {
+          "description": "Tongue: truth or lies",
+          "topic": "Tongue"
+        },
+        {
+          "description": "Kind words build peace",
+          "topic": "Kindness"
+        },
+        {
+          "description": "Prophet spoke clearly",
+          "topic": "Sunnah"
+        },
+        {
+          "description": "Slow, calm delivery",
+          "topic": "Style"
+        },
+        {
+          "description": "Think before speaking",
+          "topic": "Thinking"
+        },
+        {
+          "description": "Avoid lies, gossip",
+          "topic": "Avoid"
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "title": "Sunnah of Talking: Islamic Manners of Communication",
+      "points": [
+        {
+          "description": "Start with As-Salaamu Alaikum",
+          "topic": "Greeting"
+        },
+        {
+          "description": "Calm, clear tone",
+          "topic": "Tone"
+        },
+        {
+          "description": "No unnecessary loud voice",
+          "topic": "Volume"
+        },
+        {
+          "description": "Don't interrupt, listen well",
+          "topic": "Listening"
+        },
+        {
+          "description": "Respect elders, kind young",
+          "topic": "Respect"
+        },
+        {
+          "description": "Avoid excessive joking",
+          "topic": "Joking"
+        },
+        {
+          "description": "Every word accountable",
+          "topic": "Accountability"
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "title": "Exercise Corner: Sunnah Manners of Talking",
+      "points": [
+        {
+          "description": "Speech is a trust",
+          "topic": "Trust"
+        },
+        {
+          "description": "Matching concepts exercise",
+          "topic": "Exercise"
+        },
+        {
+          "description": "Sunnah speech recap",
+          "topic": "Recap"
+        },
+        {
+          "description": "Respectful communication",
+          "topic": "Communication"
+        },
+        {
+          "description": "Answers to questions",
+          "topic": "Answers"
+        },
+        {
+          "description": "Kind speech earns reward",
+          "topic": "Reward"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "title": "Morals and Manners in Islam",
+      "points": [
+        {
+          "description": "Respect everyone: parents teachers",
+          "topic": "Respect"
+        },
+        {
+          "description": "Daily moral responsibility",
+          "topic": "Duty"
+        },
+        {
+          "description": "Prophet perfected character",
+          "topic": "Sunnah"
+        },
+        {
+          "description": "Cleanliness manners tie",
+          "topic": "Cleanliness"
+        },
+        {
+          "description": "Outer, inner purity",
+          "topic": "Purity"
+        },
+        {
+          "description": "Good manners earn reward",
+          "topic": "Reward"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "title": "Cleanliness and Manners in Daily Life (Brushing, Hygiene, Eating and Drinking)",
+      "points": [
+        {
+          "description": "Miswak or toothbrush",
+          "topic": "Teeth"
+        },
+        {
+          "description": "Rinse mouth, trim nails",
+          "topic": "Grooming"
+        },
+        {
+          "description": "Bath, comb, clean clothes",
+          "topic": "Bathing"
+        },
+        {
+          "description": "Halal food required",
+          "topic": "Halal"
+        },
+        {
+          "description": "Eat moderately, when hungry",
+          "topic": "Moderation"
+        },
+        {
+          "description": "Wash hands before eating",
+          "topic": "Hygiene"
+        },
+        {
+          "description": "Discipline through Sunnah habits",
+          "topic": "Discipline"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "title": "Cleanliness and Eating Manners in Islam",
+      "points": [
+        {
+          "description": "Teeth cleaning encouraged",
+          "topic": "Teeth"
+        },
+        {
+          "description": "Miswak sunnah, toothbrush allowed",
+          "topic": "Miswak"
+        },
+        {
+          "description": "Daily hygiene routine",
+          "topic": "Routine"
+        },
+        {
+          "description": "Outer cleanliness, inner purity",
+          "topic": "Purity"
+        },
+        {
+          "description": "Halal with right intention",
+          "topic": "Halal"
+        },
+        {
+          "description": "Moderation, true hunger",
+          "topic": "Moderation"
+        },
+        {
+          "description": "Prevents illness",
+          "topic": "Health"
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "title": "Eating Etiquette in Islam: Manners of Cleanliness, Gratitude, and Social Conduct",
+      "points": [
+        {
+          "description": "Gratitude, humility at table",
+          "topic": "Gratitude"
+        },
+        {
+          "description": "All food from Allah",
+          "topic": "Provision"
+        },
+        {
+          "description": "Halal, clean, no excess",
+          "topic": "Rules"
+        },
+        {
+          "description": "Serve elders first",
+          "topic": "Serving"
+        },
+        {
+          "description": "Generous to guests",
+          "topic": "Guests"
+        },
+        {
+          "description": "Eat calmly, no staring",
+          "topic": "Conduct"
+        },
+        {
+          "description": "Content, no complaining",
+          "topic": "Contentment"
+        },
+        {
+          "description": "Humility, not competition",
+          "topic": "Humility"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "title": "Islamic Manners: Cleanliness, Eating Etiquette, and Good Conduct",
+      "points": [
+        {
+          "description": "Hygiene daily practice",
+          "topic": "Hygiene"
+        },
+        {
+          "description": "Miswak for teeth",
+          "topic": "Miswak"
+        },
+        {
+          "description": "Bismillah, Alhamdulillah around food",
+          "topic": "Remembrance"
+        },
+        {
+          "description": "Right hand, serve elders",
+          "topic": "Manners"
+        },
+        {
+          "description": "No staring, share fairly",
+          "topic": "Conduct"
+        },
+        {
+          "description": "Halal food awareness",
+          "topic": "Halal"
+        },
+        {
+          "description": "Nails, clothes clean",
+          "topic": "Grooming"
+        },
+        {
+          "description": "Greed, long nails wrong",
+          "topic": "Vices"
+        }
+      ]
+    }
+  ]
+}

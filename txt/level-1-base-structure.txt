@@ -1,0 +1,655 @@
+================================================================================
+LQA ADDITIONAL COURSE - LEVEL 1 - BASE STRUCTURE
+================================================================================
+
+Scope   : base-data/ only (2 chapters, 65 pages)
+Status  : base structure - no age-based data yet
+Pending : 2 more Level-1 chapters (not added yet)
+          Other levels (not created yet)
+Format  : [Page NN] strict page title
+          - [Topic] point (one-word topic, point 2-6 words)
+Use     : teacher reference - topic for plans, point for decisions
+
+================================================================================
+CHAPTER 1: Islamic Alphabets (27 pages - topics ordered A-Z)
+================================================================================
+
+[Page 01] Islamic Alphabets
+  - [Intro] Book introduction
+  - [Status] Content pending
+
+[Page 02] Allah: The One True God
+  - [Creator] Creator and Sustainer
+  - [Meaning] Meaning of name Allah
+  - [Tawheed] Tawheed: oneness foundation
+  - [Creation] Created heavens and earth
+  - [Sustenance] Provides all sustenance
+  - [Knowledge] All-knowing, hidden and open
+  - [Mercy] Mercy encompasses everything
+  - [Worship] Worship Allah alone
+
+[Page 03] Bismillah: In the Name of Allah
+  - [Meaning] Meaning of Bismillah
+  - [Quran] Opens Surah Al-Fatihah
+  - [Usage] Said before good deeds
+  - [Blessing] Brings barakah, blocks Shaytan
+  - [Timing] Before eating, sleeping, traveling
+  - [Forgetfulness] If forgotten, say phrase
+  - [Reliance] Builds reliance on Allah
+  - [Children] Teaching children early
+
+[Page 04] Cleanliness: Half of Faith
+  - [Faith] Cleanliness half of faith
+  - [Physical] Body, clothes, surroundings
+  - [Spiritual] Heart purity from sins
+  - [Wudu] Wudu before prayer
+  - [Ghusl] Ghusl full-body bath
+  - [Prayer] Clean clothes, clean ground
+  - [Teeth] Miswak for teeth
+  - [Public] Keep public spaces clean
+
+[Page 05] Dua: The Weapon of the Believer
+  - [Meaning] Calling upon Allah
+  - [Worship] Dua is worship
+  - [Timing] Special accepted times
+  - [Conditions] Conditions: sincerity, concentration
+  - [Etiquette] Etiquette: face qiblah
+  - [Parents] Dua for parents
+  - [Hardship] Dua in hardship
+  - [Power] Changes destiny
+
+[Page 06] Eid: Celebrations of Gratitude
+  - [Types] Two Eids: Fitr, Adha
+  - [Fitr] Eid al-Fitr after Ramadan
+  - [Adha] Eid al-Adha with Hajj
+  - [Rituals] Prayer, takbeer, visits
+  - [Charity] Zakat al-Fitr before prayer
+  - [Sacrifice] Share sacrifice meat
+  - [Sunnah] Sunnah: bathe, eat dates
+  - [Spirit] Gratitude, generosity, unity
+
+[Page 07] Faith: The Foundation of Islam
+  - [Iman] Iman: heart, tongue, actions
+  - [Pillars] Six pillars of Iman
+  - [Allah] Belief in Allah
+  - [Angels] Angels: light, obedience
+  - [Books] Divine books: Torah to Quran
+  - [Prophets] Prophets: Adam to Muhammad
+  - [Judgment] Day of Judgment accountability
+  - [Qadr] Divine decree: Qadr
+  - [Growth] Faith grows, weakens
+
+[Page 08] Greetings: Spreading Peace
+  - [Salam] Greeting: Assalamu Alaikum
+  - [Meaning] Meaning: peace upon you
+  - [Fullform] Full greeting form
+  - [Response] Respond with better greeting
+  - [Others] Greet non-Muslims kindly
+  - [Home] Salam entering homes
+  - [Children] Greet children sunnah
+  - [Phrases] JazakAllah, BarakAllahu, MashaAllah
+
+[Page 09] Hajj: The Journey of a Lifetime
+  - [Pillar] Fifth pillar, once lifetime
+  - [Timing] Dhul Hijjah month
+  - [Ihram] Ihram white garments
+  - [Tawaf] Tawaf seven rounds
+  - [Sa'ee] Sa'ee Safa to Marwah
+  - [Arafah] Arafah: most important ritual
+  - [Stoning] Muzdalifah pebbles, Mina stoning
+  - [Sacrifice] Sacrifice and shaving
+  - [Lessons] Equality, humility, unity
+
+[Page 10] Islam: The Complete Way of Life
+  - [Meaning] Islam: submission to Allah
+  - [Pillars] Five pillars overview
+  - [Shahadah] Shahadah declaration of faith
+  - [Salah] Salah five daily prayers
+  - [Zakat] Zakat fixed charity
+  - [Sawm] Sawm fasting Ramadan
+  - [Hajj] Hajj once lifetime
+  - [Life] Guides personal, family, social
+
+[Page 11] Jannah: The Eternal Paradise
+  - [Reward] Eternal paradise reward
+  - [Description] Gardens, rivers, palaces
+  - [Levels] Levels: highest Firdaus
+  - [Entry] Entry by Allah's mercy
+  - [People] Righteous people enter
+  - [Eternity] No sickness, sadness, death
+  - [Vision] Seeing Allah highest reward
+  - [Paths] Paths: prayer, charity, kindness
+
+[Page 12] Kabah: The House of Allah
+  - [House] Sacred house in Makkah
+  - [Building] Built by Ibrahim, Ismail
+  - [Qiblah] Qiblah for all prayers
+  - [Stone] Black Stone eastern corner
+  - [Kiswah] Kiswah gold-embroidered covering
+  - [Tawaf] Tawaf seven rounds
+  - [Makkah] Makkah: holiest city
+  - [Reward] Masjid al-Haram reward
+
+[Page 13] La ilaha illallah: The Foundation of Faith
+  - [Meaning] No god but Allah
+  - [Shahadah] First part of Shahadah
+  - [Virtue] Key to Paradise
+  - [Structure] Negation then affirmation
+  - [Shirk] Rejects all shirk
+  - [Tawheed] Essence of Tawheed
+  - [Conditions] Seven conditions required
+  - [Dhikr] Daily best dhikr
+
+[Page 14] Mosque: The House of Allah
+  - [Purpose] Place of worship
+  - [Community] Community learning center
+  - [Entering] Enter right foot dua
+  - [Leaving] Leave left foot dua
+  - [Reward] Congregation reward 27 times
+  - [Quba] First mosque: Quba
+  - [Sacred] Three sacred mosques
+  - [Children] Children welcomed gently
+
+[Page 15] Neighbour: Rights and Responsibilities
+  - [Hadith] Jibreel advised neighbours
+  - [Rights] Rights: kindness, help
+  - [Kindness] Share food, visit sick
+  - [Help] Help need regardless religion
+  - [Harm] No noise or harm
+  - [Patience] Patience with faults
+  - [Children] Teach children respect
+
+[Page 16] Obedience: Submission to Allah and His Messenger
+  - [Meaning] Following Allah, Prophet commands
+  - [Allah] Obey Allah in all
+  - [Sunnah] Follow Prophet's Sunnah
+  - [Parents] Obey parents kindly
+  - [Leaders] Obey leaders, not sin
+  - [Limits] No obedience in sin
+  - [Sin] Disobedience brings darkness
+
+[Page 17] Prophet: The Chosen Messengers of Allah
+  - [Meaning] Chosen messengers of Allah
+  - [Titles] Nabi and Rasool
+  - [Message] Same message: Tawheed
+  - [Timeline] First: Adam, last: Muhammad
+  - [Muhammad] Muhammad: final messenger
+  - [Ibrahim] Ibrahim: friend of Allah
+  - [Musa] Musa: Torah, Pharaoh
+  - [Isa] Isa: miracles, raised alive
+  - [Belief] Believe in all prophets
+
+[Page 18] Quran: The Final Revelation
+  - [Book] Final divine book
+  - [Revelation] Revealed 23 years
+  - [Structure] 114 surahs, 30 juz
+  - [Preservation] Preserved unchanged Arabic
+  - [Guidance] Guides worship, righteous life
+  - [Recitation] Recitation earns reward
+  - [Reflection] Understanding and reflection
+  - [Healing] Healing for hearts
+
+[Page 19] Ramadan: The Month of Blessings
+  - [Month] Ninth, holiest month
+  - [Fasting] Fasting dawn to sunset
+  - [Purpose] Self-control, empathy
+  - [Tarawih] Tarawih night prayers
+  - [Quran] Complete the Quran
+  - [Qadr] Laylatul Qadr: thousand months
+  - [Fitr] Zakat al-Fitr before Eid
+  - [Itikaf] I'tikaf last ten days
+
+[Page 20] Salah: The Pillar of Islam
+  - [Pillar] Second pillar of faith
+  - [Prayers] Five daily prayers
+  - [Judgment] First deed judged
+  - [Conditions] Conditions: purity, qiblah
+  - [Actions] Standing, bowing, prostration
+  - [Reward] Congregation 27 times reward
+  - [Benefit] Prevents immorality, evil
+  - [Children] Teach children age seven
+
+[Page 21] Tawheed: The Oneness of Allah
+  - [Overview] Oneness in three categories
+  - [Rububiyyah] Rububiyyah: sole Creator
+  - [Uluhiyyah] Uluhiyyah: sole worship
+  - [Attributes] Asma was-Sifat: names attributes
+  - [Shirk] Shirk: greatest sin
+  - [Major] Major shirk exits faith
+  - [Minor] Minor shirk diminishes sincerity
+  - [Mistakes] Amulets, charms mistakes
+
+[Page 22] Umrah: The Lesser Pilgrimage
+  - [Timing] Any time of year
+  - [Forgiveness] Forgiveness between Umrahs
+  - [Virtue] Equal Hajj in Ramadan
+  - [Rituals] Four main rituals
+  - [Ihram] Ihram prescribed garments
+  - [Tawaf] Tawaf from Black Stone
+  - [Sa'ee] Sa'ee for Hajar
+  - [Shaving] Shave or trim hair
+
+[Page 23] Valley: Sacred Valleys
+  - [Tuwa] Valley of Tuwa: Musa
+  - [Mina] Mina: pilgrimage, stoning
+  - [Muzdalifah] Muzdalifah: rest, pebbles
+  - [Arafat] Arafat: supplication day
+  - [Paradise] Paradise: home of peace
+  - [Yusuf] Yusuf thrown in valley
+  - [Humility] Humility like valleys
+  - [Patience] Patience through dark valleys
+
+[Page 24] Wudu: Purification Before Prayer
+  - [Meaning] Washing before salah
+  - [Virtue] Key to prayer
+  - [Steps] Seven washing steps
+  - [Sunnah] Sunnah: miswak, Bismillah
+  - [Spiritual] Spiritual act, sins cleanse
+  - [Nullifiers] Nullifiers: bathroom, sleep
+  - [Renewal] Renew before each prayer
+  - [Sleeping] Wudu before sleeping
+
+[Page 25] Wrong Deeds: Sins to Avoid
+  - [Meaning] Actions displeasing Allah
+  - [Major] Major sins list
+  - [Minor] Minor sins harden heart
+  - [Tongue] Tongue sins: gossip, lying
+  - [Heart] Heart sins: jealousy, arrogance
+  - [Senses] Guard eyes, ears
+  - [Repentance] Four conditions repentance
+  - [Mercy] Repentance like never sinned
+
+[Page 26] Yelling: Controlling Anger and Speech
+  - [Problem] Yelling discouraged in Islam
+  - [Anger] Sit, lie when angry
+  - [Strength] Strength: self-control
+  - [Refuge] Seek refuge from Shaytan
+  - [Wudu] Wudu cools anger
+  - [Speech] Speak softly, gently
+  - [Silence] Silence saves
+  - [Forgiveness] Forgiveness over retaliation
+
+[Page 27] Zakat: Purifying Wealth
+  - [Pillar] Third pillar of Islam
+  - [Rate] 2.5 percent yearly
+  - [Minimum] Minimum wealth one year
+  - [Recipients] Eight recipient categories
+  - [Purpose] Reduces poverty, purifies
+  - [Fitr] Zakat al-Fitr before Eid
+  - [Sadaqah] Voluntary charity always
+  - [Manners] Give secretly, sincerely
+
+================================================================================
+CHAPTER 2: Kalimas and Manners (38 pages)
+================================================================================
+
+[Page 01] I Am a Muslim: Islam Is My Religion (Condensed)
+  - [Meaning] Muslim: submission to Allah
+  - [Identity] Not mere identity
+  - [Foundation] Tawheed and Shahadah foundation
+  - [Pillars] Five pillars Hadith Jibreel
+  - [Duties] Moral responsibilities daily
+  - [Life] Personal, family, social life
+  - [Sources] Qur'an, Sunnah: true sources
+  - [Growth] Continuous self-improvement
+
+[Page 02] Meaning of “Allah Made Me”
+  - [Creation] Allah created every human
+  - [Tawheed] Tawheed in Rububiyyah
+  - [Design] Created best form
+  - [Purpose] Life: worship, test
+  - [Hereafter] Accountability Hereafter
+  - [Gratitude] Gifts build humility, gratitude
+  - [Duty] Use abilities pleasing Allah
+  - [Patience] Patience through meaningful test
+
+[Page 03] Allah as the Creator and the Meaning of Saying SubhanAllah
+  - [Creator] Allah sole Creator
+  - [AlKhaliq] Al-Khaliq: from nothing
+  - [Design] Creation designed, not random
+  - [Signs] Nature: signs of Allah
+  - [SubhanAllah] SubhanAllah: glory be Allah
+  - [Worship] Beauty becomes worship
+  - [Reflection] Reflection builds gratitude
+
+[Page 04] Allah Al-Khaliq: The Creator of Everything
+  - [AlKhaliq] Al-Khaliq: The Creator
+  - [Power] Creates without help or material
+  - [Dependence] Humans depend fully
+  - [Nature] Nature ordered by will
+  - [SubhanAllah] SubhanAllah recognition of perfection
+  - [Reflection] Reflection increases awareness
+  - [Remembrance] Remember Creator always
+
+[Page 05] Allah as Al-Razzaq (The Provider)
+  - [AlRazzaq] Al-Razzaq: continuous provider
+  - [Provision] Provision: food, health, knowledge
+  - [Quran] Qur'an guarantees sustenance
+  - [Trust] Recognizing builds trust, reduces anxiety
+  - [Gratitude] Gratitude increases blessings
+  - [Effort] Effort without greed
+  - [Reliance] Trust Allah, work halal
+
+[Page 06] Allah as the Giver of Food and Sustenance
+  - [Blessing] Food: blessing from Allah
+  - [Signs] Rain, crops: divine signs
+  - [Variety] Fruits, grains, milk provided
+  - [Thanks] Thank Allah after eating
+  - [Moderation] Moderation, avoid waste
+  - [Worship] Food enables worship
+  - [Praise] Begin, end with praise
+  - [Sharing] Share, never waste
+
+[Page 07] Belief in Allah: The One Creator and Sustainer
+  - [Creator] Allah: only Creator
+  - [Attributes] Self-sufficient, no form
+  - [Knowledge] Eternal, unseen, all-knowing
+  - [Dependence] Creation fully dependent
+  - [Power] He gives life, death
+  - [Mercy] Mercy greater than anger
+  - [Shirk] Avoid shirk entirely
+  - [Awareness] Awareness breeds honesty
+
+[Page 08] Allah as the Greatest Creator
+  - [Power] Creates from nothing
+  - [Contrast] Humans only rearrange materials
+  - [Design] Perfect, unmatched design
+  - [Sustenance] Continuously sustains creation
+  - [Clarification] Prophet: human, not divine
+  - [Test] Life: purposeful test
+  - [Reflection] Reflect, stay grateful
+
+[Page 09] Prophethood in Islam and Hazrat Muhammad ﷺ as the Final Messenger
+  - [Nabi] Nabi receives guidance
+  - [Rasool] Rasool brings new law
+  - [Difference] Every Rasool is Nabi
+  - [Finality] Muhammad: Seal of Prophets
+  - [Evidence] Qur'an, hadith finality proofs
+  - [Previous] Earlier prophets confirmed completed
+  - [Warning] Reject new prophethood claims
+
+[Page 10] Divine Books in Islam and the Qur’an as the Final Revelation
+  - [Revelation] Books revealed via Jibreel
+  - [Scriptures] Tawrah, Zabur, Injeel
+  - [Purpose] Guide worship, morality
+  - [Alteration] Earlier books altered
+  - [Confirmation] Qur'an confirms, corrects
+  - [Finality] Final universal revelation
+  - [Preservation] Guaranteed preservation
+
+[Page 11] The Holy Qur’an: The Final Revelation of Allah
+  - [Finality] Final book for humanity
+  - [Revelation] Revealed 23 years, Jibreel
+  - [Structure] Arabic, 114 surahs
+  - [Message] Calls to Tawheed
+  - [Preservation] Protected from alteration
+  - [Spread] Memorized, written worldwide
+  - [Previous] Confirms earlier scriptures
+  - [Clarification] Translation not the Qur'an
+
+[Page 12] Respect and Proper Etiquette of the Holy Qur’an
+  - [Status] Speech of Allah
+  - [Handling] Keep clean, elevated
+  - [Wudu] Wudu before touching
+  - [Recitation] Daily recitation habit
+  - [Practice] Apply its teachings
+  - [Learning] Learn and teach
+  - [Care] Handle with care
+
+[Page 13] Islamic Etiquette of Eating: Cleanliness and Saying Bismillah
+  - [Worship] Eating as worship
+  - [Hygiene] Wash hands before meals
+  - [Health] Cleanliness protects health
+  - [Bismillah] Bismillah before eating
+  - [Shaytan] Shaytan excluded by name
+  - [Forgetfulness] Forgotten: say phrase
+  - [Barakah] Barakah in food
+  - [Children] Teach children habits
+
+[Page 14] Saying Sorry
+  - [Regret] Admit mistake, feel regret
+  - [Character] Honesty, humility manners
+  - [Repentance] Allah loves repentance
+  - [Sunnah] Prophet sought forgiveness
+  - [Sincerity] Sincere: no excuses
+  - [Amends] Correct harm, don't repeat
+  - [Benefit] Builds trust, respect
+
+[Page 15] Alhamdulillah: Meaning, Usage, and Everyday Practice in Islam
+  - [Meaning] All praise belongs Allah
+  - [Quran] Opens Surah Al-Fatihah
+  - [Virtue] Gratitude increases blessings
+  - [Eating] After eating thanks
+  - [Situations] Success, health, safety
+  - [Routine] Morning and night
+  - [Contentment] Others' blessings, no jealousy
+  - [Sincerity] Say with meaning
+
+[Page 16] JazakAllah: Meaning, Importance, and Islamic Etiquette of Gratitude
+  - [Meaning] May Allah reward you
+  - [Gratitude] Gratitude to people
+  - [Virtue] Part of thanking Allah
+  - [Hadith] Hadith: Abu Dawood
+  - [Dua] Dua, not phrase
+  - [Usage] Best: JazakAllahu Khayran
+  - [Timing] Say when helped
+  - [Children] Teach children regularly
+
+[Page 17] Salah (Namaz): Meaning, Purpose, and Importance in Islam
+  - [Purpose] Direct communication with Allah
+  - [Pillar] Second pillar, five daily
+  - [Benefit] Prevents sin, brings peace
+  - [Judgment] First deed questioned
+  - [Structure] Structure: stand, bow, prostrate
+  - [Tashahhud] Ends Tashahhud, Salam
+  - [Discipline] Regular builds discipline
+  - [Children] Teach children early
+
+[Page 18] Kalima Tayyibah and the Foundation of Islamic Belief
+  - [Kalima] La ilaha illallah Muhammadur Rasulullah
+  - [Tawheed] Only Allah worthy worship
+  - [Entry] Entry into Islam
+  - [Iman] Iman: five beliefs
+  - [Tayyibah] Tayyibah: pure belief
+  - [Virtue] Best remembrance, forgiveness
+  - [Practice] Reflect in actions
+  - [Habits] Good habits support worship
+
+[Page 19] Shahada (Second Kalima): Meaning, Evidence, and Importance in Islam
+  - [Meaning] Bearing witness to faith
+  - [Message] Allah One, Muhammad Messenger
+  - [Tawheed] Tawheed clearest expression
+  - [Titles] Rasool, Nabi meanings
+  - [Pillar] First pillar of Islam
+  - [Hadith] After wudu: Paradise gates
+  - [Benefit] Strengthen faith, remove doubts
+  - [Practice] Live it, not speak
+
+[Page 20] Belief in Angels in Islam: Nature, Purpose, and Understanding
+  - [Iman] Part of Iman
+  - [Ghayb] Unseen world, real
+  - [Creation] Created from light
+  - [Obedience] Never disobey Allah
+  - [Duties] Jibreel, Mikaeel, Israfeel duties
+  - [Wahi] Wahi: revelation carrier
+  - [Recording] Record deeds
+  - [Clarification] Not divine or gendered
+
+[Page 21] Sunnah of Drinking: Islamic Etiquettes, Manners, and Wisdom
+  - [Water] Water: blessing, mercy
+  - [Bismillah] Bismillah before, Alhamdulillah after
+  - [Hand] Right hand only
+  - [Posture] Sit while drinking
+  - [Hygiene] Never blow drinks
+  - [Moderation] Three sips moderation
+  - [Dua] Milk dua
+  - [Waste] Never waste water
+
+[Page 22] Important Prophets in Islam: Their Role, Message, and Lessons
+  - [Message] All prophets: one message
+  - [Adam] Adam: first prophet
+  - [Nuh] Nuh: patient calling
+  - [Ibrahim] Ibrahim: broke idols
+  - [Ismail] Ismail: obedience, Kaaba
+  - [Musa] Musa: faced Pharaoh
+  - [Isa] Isa: miracles, not divine
+  - [Yusuf] Yusuf: forgiveness after betrayal
+  - [Ayyub] Ayyub: endurance in illness
+  - [Rulers] Dawud, Sulayman: justice, wisdom
+  - [Yunus] Yunus: repentance, mercy
+  - [Zakariyya] Zakariyya: dua power
+  - [Muhammad] Muhammad: final prophet
+
+[Page 23] Prophets of Allah in Islam
+  - [Nature] Human, not divine
+  - [Revelation] Receive revelation
+  - [Message] Call to Tawheed
+  - [Timeline] First Adam, last Muhammad
+  - [Status] Best honored humans
+  - [Qualities] Truthful, protected
+  - [Miracles] Miracles by Allah
+  - [Miracle] Quran: greatest miracle
+  - [Belief] Rejecting one rejects all
+
+[Page 24] Our Beloved Prophet Muhammad ﷺ
+  - [Finality] Last Messenger, all humanity
+  - [Titles] Both Nabi and Rasool
+  - [Seerah] Seerah: perfect example
+  - [Birth] Born Makkah, Quraysh
+  - [Family] Father Abdullah, mother Aamina
+  - [Status] Mercy for all worlds
+  - [Message] Called to pure Tawheed
+  - [Character] Honesty, mercy, justice
+
+[Page 25] Our Beloved Prophet Muhammad ﷺ
+  - [Status] Most honored human
+  - [Leadership] Leader of prophets
+  - [Love] Love shown by Sunnah
+  - [Trust] Al-Amin: trustworthy
+  - [Mission] Brought darkness to light
+  - [Following] Follow Sunnah daily
+  - [Expressions] Learn Seerah, recite Naats
+  - [Example] Perfect role model
+
+[Page 26] Saying Thanks in Islam (JazākAllāh Khair)
+  - [Gratitude] Gratitude to Allah, people
+  - [Dua] Thanks as dua
+  - [Phrase] Best: JazakAllahu Khairan
+  - [Meaning] May Allah reward you
+  - [Timing] Say when helped, gifted
+  - [Benefit] Spreads love, respect
+  - [Mistake] No gratitude in heart
+  - [Children] Teach children manners
+
+[Page 27] Good Deeds in Islam: Building a Life of Righteous Actions
+  - [Meaning] Actions pleasing Allah
+  - [Term] Called amal salih
+  - [Faith] Faith needs action
+  - [Types] Worship plus good behavior
+  - [Consistency] Small consistent deeds valued
+  - [Record] Every deed recorded
+  - [Intent] Intention matters
+  - [Reward] Closeness to Allah
+
+[Page 28] Respect in Islam: A Core Duty of a Muslim
+  - [Meaning] Valuing others' dignity
+  - [Akhlaq] Part of akhlaq
+  - [Teaching] Commands good character
+  - [Parents] Respect parents greatly
+  - [Listening] Listen, don't interrupt
+  - [Calmness] Stay calm accepting correction
+  - [Benefit] Builds trust, reduces conflict
+
+[Page 29] Good Manners and Respect in Islam
+  - [Faith] Manners part of faith
+  - [Hadith] Best Muslims: best character
+  - [Sunnah] Patience, kindness sunnah
+  - [Respect] Respect parents, elders
+  - [Speech] Polite speech always
+  - [Anger] Avoid anger, arguments
+  - [Benefit] Builds peaceful families
+
+[Page 30] Respect for Elders in Islam
+  - [Meaning] Honor and care
+  - [Greeting] Greet elders first
+  - [Help] Offer seat, help
+  - [Listening] Listen without interrupting
+  - [Family] Builds family ties
+  - [Youth] Teaches young humility
+  - [Scope] Respect, not just parents
+
+[Page 31] Manners of Talking in Islam
+  - [Faith] Speech reflects faith
+  - [Tongue] Tongue: truth or lies
+  - [Kindness] Kind words build peace
+  - [Sunnah] Prophet spoke clearly
+  - [Style] Slow, calm delivery
+  - [Thinking] Think before speaking
+  - [Avoid] Avoid lies, gossip
+
+[Page 32] Sunnah of Talking: Islamic Manners of Communication
+  - [Greeting] Start with As-Salaamu Alaikum
+  - [Tone] Calm, clear tone
+  - [Volume] No unnecessary loud voice
+  - [Listening] Don't interrupt, listen well
+  - [Respect] Respect elders, kind young
+  - [Joking] Avoid excessive joking
+  - [Accountability] Every word accountable
+
+[Page 33] Exercise Corner: Sunnah Manners of Talking
+  - [Trust] Speech is a trust
+  - [Exercise] Matching concepts exercise
+  - [Recap] Sunnah speech recap
+  - [Communication] Respectful communication
+  - [Answers] Answers to questions
+  - [Reward] Kind speech earns reward
+
+[Page 34] Morals and Manners in Islam
+  - [Respect] Respect everyone: parents teachers
+  - [Duty] Daily moral responsibility
+  - [Sunnah] Prophet perfected character
+  - [Cleanliness] Cleanliness manners tie
+  - [Purity] Outer, inner purity
+  - [Reward] Good manners earn reward
+
+[Page 35] Cleanliness and Manners in Daily Life (Brushing, Hygiene, Eating and Drinking)
+  - [Teeth] Miswak or toothbrush
+  - [Grooming] Rinse mouth, trim nails
+  - [Bathing] Bath, comb, clean clothes
+  - [Halal] Halal food required
+  - [Moderation] Eat moderately, when hungry
+  - [Hygiene] Wash hands before eating
+  - [Discipline] Discipline through Sunnah habits
+
+[Page 36] Cleanliness and Eating Manners in Islam
+  - [Teeth] Teeth cleaning encouraged
+  - [Miswak] Miswak sunnah, toothbrush allowed
+  - [Routine] Daily hygiene routine
+  - [Purity] Outer cleanliness, inner purity
+  - [Halal] Halal with right intention
+  - [Moderation] Moderation, true hunger
+  - [Health] Prevents illness
+
+[Page 37] Eating Etiquette in Islam: Manners of Cleanliness, Gratitude, and Social Conduct
+  - [Gratitude] Gratitude, humility at table
+  - [Provision] All food from Allah
+  - [Rules] Halal, clean, no excess
+  - [Serving] Serve elders first
+  - [Guests] Generous to guests
+  - [Conduct] Eat calmly, no staring
+  - [Contentment] Content, no complaining
+  - [Humility] Humility, not competition
+
+[Page 38] Islamic Manners: Cleanliness, Eating Etiquette, and Good Conduct
+  - [Hygiene] Hygiene daily practice
+  - [Miswak] Miswak for teeth
+  - [Remembrance] Bismillah, Alhamdulillah around food
+  - [Manners] Right hand, serve elders
+  - [Conduct] No staring, share fairly
+  - [Halal] Halal food awareness
+  - [Grooming] Nails, clothes clean
+  - [Vices] Greed, long nails wrong
+
+================================================================================
+END - Age-based data to be added later (as sibling JSONs)
+================================================================================

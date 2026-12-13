@@ -1,0 +1,1016 @@
+{
+  "level": 1,
+  "chapter": "Islamic Alphabets",
+  "type": "base",
+  "ageless": true,
+  "description": "Ageless base structure. Age-based JSONs will be added as sibling files.",
+  "pageCount": 27,
+  "pages": [
+    {
+      "page": 1,
+      "title": "Islamic Alphabets",
+      "points": [
+        {
+          "description": "Book introduction",
+          "topic": "Intro"
+        },
+        {
+          "description": "Content pending",
+          "topic": "Status"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "title": "Allah: The One True God",
+      "points": [
+        {
+          "description": "Creator and Sustainer",
+          "topic": "Creator"
+        },
+        {
+          "description": "Meaning of name Allah",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Tawheed: oneness foundation",
+          "topic": "Tawheed"
+        },
+        {
+          "description": "Created heavens and earth",
+          "topic": "Creation"
+        },
+        {
+          "description": "Provides all sustenance",
+          "topic": "Sustenance"
+        },
+        {
+          "description": "All-knowing, hidden and open",
+          "topic": "Knowledge"
+        },
+        {
+          "description": "Mercy encompasses everything",
+          "topic": "Mercy"
+        },
+        {
+          "description": "Worship Allah alone",
+          "topic": "Worship"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "title": "Bismillah: In the Name of Allah",
+      "points": [
+        {
+          "description": "Meaning of Bismillah",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Opens Surah Al-Fatihah",
+          "topic": "Quran"
+        },
+        {
+          "description": "Said before good deeds",
+          "topic": "Usage"
+        },
+        {
+          "description": "Brings barakah, blocks Shaytan",
+          "topic": "Blessing"
+        },
+        {
+          "description": "Before eating, sleeping, traveling",
+          "topic": "Timing"
+        },
+        {
+          "description": "If forgotten, say phrase",
+          "topic": "Forgetfulness"
+        },
+        {
+          "description": "Builds reliance on Allah",
+          "topic": "Reliance"
+        },
+        {
+          "description": "Teaching children early",
+          "topic": "Children"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "title": "Cleanliness: Half of Faith",
+      "points": [
+        {
+          "description": "Cleanliness half of faith",
+          "topic": "Faith"
+        },
+        {
+          "description": "Body, clothes, surroundings",
+          "topic": "Physical"
+        },
+        {
+          "description": "Heart purity from sins",
+          "topic": "Spiritual"
+        },
+        {
+          "description": "Wudu before prayer",
+          "topic": "Wudu"
+        },
+        {
+          "description": "Ghusl full-body bath",
+          "topic": "Ghusl"
+        },
+        {
+          "description": "Clean clothes, clean ground",
+          "topic": "Prayer"
+        },
+        {
+          "description": "Miswak for teeth",
+          "topic": "Teeth"
+        },
+        {
+          "description": "Keep public spaces clean",
+          "topic": "Public"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "title": "Dua: The Weapon of the Believer",
+      "points": [
+        {
+          "description": "Calling upon Allah",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Dua is worship",
+          "topic": "Worship"
+        },
+        {
+          "description": "Special accepted times",
+          "topic": "Timing"
+        },
+        {
+          "description": "Conditions: sincerity, concentration",
+          "topic": "Conditions"
+        },
+        {
+          "description": "Etiquette: face qiblah",
+          "topic": "Etiquette"
+        },
+        {
+          "description": "Dua for parents",
+          "topic": "Parents"
+        },
+        {
+          "description": "Dua in hardship",
+          "topic": "Hardship"
+        },
+        {
+          "description": "Changes destiny",
+          "topic": "Power"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "title": "Eid: Celebrations of Gratitude",
+      "points": [
+        {
+          "description": "Two Eids: Fitr, Adha",
+          "topic": "Types"
+        },
+        {
+          "description": "Eid al-Fitr after Ramadan",
+          "topic": "Fitr"
+        },
+        {
+          "description": "Eid al-Adha with Hajj",
+          "topic": "Adha"
+        },
+        {
+          "description": "Prayer, takbeer, visits",
+          "topic": "Rituals"
+        },
+        {
+          "description": "Zakat al-Fitr before prayer",
+          "topic": "Charity"
+        },
+        {
+          "description": "Share sacrifice meat",
+          "topic": "Sacrifice"
+        },
+        {
+          "description": "Sunnah: bathe, eat dates",
+          "topic": "Sunnah"
+        },
+        {
+          "description": "Gratitude, generosity, unity",
+          "topic": "Spirit"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "title": "Faith: The Foundation of Islam",
+      "points": [
+        {
+          "description": "Iman: heart, tongue, actions",
+          "topic": "Iman"
+        },
+        {
+          "description": "Six pillars of Iman",
+          "topic": "Pillars"
+        },
+        {
+          "description": "Belief in Allah",
+          "topic": "Allah"
+        },
+        {
+          "description": "Angels: light, obedience",
+          "topic": "Angels"
+        },
+        {
+          "description": "Divine books: Torah to Quran",
+          "topic": "Books"
+        },
+        {
+          "description": "Prophets: Adam to Muhammad",
+          "topic": "Prophets"
+        },
+        {
+          "description": "Day of Judgment accountability",
+          "topic": "Judgment"
+        },
+        {
+          "description": "Divine decree: Qadr",
+          "topic": "Qadr"
+        },
+        {
+          "description": "Faith grows, weakens",
+          "topic": "Growth"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "title": "Greetings: Spreading Peace",
+      "points": [
+        {
+          "description": "Greeting: Assalamu Alaikum",
+          "topic": "Salam"
+        },
+        {
+          "description": "Meaning: peace upon you",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Full greeting form",
+          "topic": "Fullform"
+        },
+        {
+          "description": "Respond with better greeting",
+          "topic": "Response"
+        },
+        {
+          "description": "Greet non-Muslims kindly",
+          "topic": "Others"
+        },
+        {
+          "description": "Salam entering homes",
+          "topic": "Home"
+        },
+        {
+          "description": "Greet children sunnah",
+          "topic": "Children"
+        },
+        {
+          "description": "JazakAllah, BarakAllahu, MashaAllah",
+          "topic": "Phrases"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "title": "Hajj: The Journey of a Lifetime",
+      "points": [
+        {
+          "description": "Fifth pillar, once lifetime",
+          "topic": "Pillar"
+        },
+        {
+          "description": "Dhul Hijjah month",
+          "topic": "Timing"
+        },
+        {
+          "description": "Ihram white garments",
+          "topic": "Ihram"
+        },
+        {
+          "description": "Tawaf seven rounds",
+          "topic": "Tawaf"
+        },
+        {
+          "description": "Sa'ee Safa to Marwah",
+          "topic": "Sa'ee"
+        },
+        {
+          "description": "Arafah: most important ritual",
+          "topic": "Arafah"
+        },
+        {
+          "description": "Muzdalifah pebbles, Mina stoning",
+          "topic": "Stoning"
+        },
+        {
+          "description": "Sacrifice and shaving",
+          "topic": "Sacrifice"
+        },
+        {
+          "description": "Equality, humility, unity",
+          "topic": "Lessons"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "title": "Islam: The Complete Way of Life",
+      "points": [
+        {
+          "description": "Islam: submission to Allah",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Five pillars overview",
+          "topic": "Pillars"
+        },
+        {
+          "description": "Shahadah declaration of faith",
+          "topic": "Shahadah"
+        },
+        {
+          "description": "Salah five daily prayers",
+          "topic": "Salah"
+        },
+        {
+          "description": "Zakat fixed charity",
+          "topic": "Zakat"
+        },
+        {
+          "description": "Sawm fasting Ramadan",
+          "topic": "Sawm"
+        },
+        {
+          "description": "Hajj once lifetime",
+          "topic": "Hajj"
+        },
+        {
+          "description": "Guides personal, family, social",
+          "topic": "Life"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "title": "Jannah: The Eternal Paradise",
+      "points": [
+        {
+          "description": "Eternal paradise reward",
+          "topic": "Reward"
+        },
+        {
+          "description": "Gardens, rivers, palaces",
+          "topic": "Description"
+        },
+        {
+          "description": "Levels: highest Firdaus",
+          "topic": "Levels"
+        },
+        {
+          "description": "Entry by Allah's mercy",
+          "topic": "Entry"
+        },
+        {
+          "description": "Righteous people enter",
+          "topic": "People"
+        },
+        {
+          "description": "No sickness, sadness, death",
+          "topic": "Eternity"
+        },
+        {
+          "description": "Seeing Allah highest reward",
+          "topic": "Vision"
+        },
+        {
+          "description": "Paths: prayer, charity, kindness",
+          "topic": "Paths"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "title": "Kabah: The House of Allah",
+      "points": [
+        {
+          "description": "Sacred house in Makkah",
+          "topic": "House"
+        },
+        {
+          "description": "Built by Ibrahim, Ismail",
+          "topic": "Building"
+        },
+        {
+          "description": "Qiblah for all prayers",
+          "topic": "Qiblah"
+        },
+        {
+          "description": "Black Stone eastern corner",
+          "topic": "Stone"
+        },
+        {
+          "description": "Kiswah gold-embroidered covering",
+          "topic": "Kiswah"
+        },
+        {
+          "description": "Tawaf seven rounds",
+          "topic": "Tawaf"
+        },
+        {
+          "description": "Makkah: holiest city",
+          "topic": "Makkah"
+        },
+        {
+          "description": "Masjid al-Haram reward",
+          "topic": "Reward"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "title": "La ilaha illallah: The Foundation of Faith",
+      "points": [
+        {
+          "description": "No god but Allah",
+          "topic": "Meaning"
+        },
+        {
+          "description": "First part of Shahadah",
+          "topic": "Shahadah"
+        },
+        {
+          "description": "Key to Paradise",
+          "topic": "Virtue"
+        },
+        {
+          "description": "Negation then affirmation",
+          "topic": "Structure"
+        },
+        {
+          "description": "Rejects all shirk",
+          "topic": "Shirk"
+        },
+        {
+          "description": "Essence of Tawheed",
+          "topic": "Tawheed"
+        },
+        {
+          "description": "Seven conditions required",
+          "topic": "Conditions"
+        },
+        {
+          "description": "Daily best dhikr",
+          "topic": "Dhikr"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "title": "Mosque: The House of Allah",
+      "points": [
+        {
+          "description": "Place of worship",
+          "topic": "Purpose"
+        },
+        {
+          "description": "Community learning center",
+          "topic": "Community"
+        },
+        {
+          "description": "Enter right foot dua",
+          "topic": "Entering"
+        },
+        {
+          "description": "Leave left foot dua",
+          "topic": "Leaving"
+        },
+        {
+          "description": "Congregation reward 27 times",
+          "topic": "Reward"
+        },
+        {
+          "description": "First mosque: Quba",
+          "topic": "Quba"
+        },
+        {
+          "description": "Three sacred mosques",
+          "topic": "Sacred"
+        },
+        {
+          "description": "Children welcomed gently",
+          "topic": "Children"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "title": "Neighbour: Rights and Responsibilities",
+      "points": [
+        {
+          "description": "Jibreel advised neighbours",
+          "topic": "Hadith"
+        },
+        {
+          "description": "Rights: kindness, help",
+          "topic": "Rights"
+        },
+        {
+          "description": "Share food, visit sick",
+          "topic": "Kindness"
+        },
+        {
+          "description": "Help need regardless religion",
+          "topic": "Help"
+        },
+        {
+          "description": "No noise or harm",
+          "topic": "Harm"
+        },
+        {
+          "description": "Patience with faults",
+          "topic": "Patience"
+        },
+        {
+          "description": "Teach children respect",
+          "topic": "Children"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "title": "Obedience: Submission to Allah and His Messenger",
+      "points": [
+        {
+          "description": "Following Allah, Prophet commands",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Obey Allah in all",
+          "topic": "Allah"
+        },
+        {
+          "description": "Follow Prophet's Sunnah",
+          "topic": "Sunnah"
+        },
+        {
+          "description": "Obey parents kindly",
+          "topic": "Parents"
+        },
+        {
+          "description": "Obey leaders, not sin",
+          "topic": "Leaders"
+        },
+        {
+          "description": "No obedience in sin",
+          "topic": "Limits"
+        },
+        {
+          "description": "Disobedience brings darkness",
+          "topic": "Sin"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "title": "Prophet: The Chosen Messengers of Allah",
+      "points": [
+        {
+          "description": "Chosen messengers of Allah",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Nabi and Rasool",
+          "topic": "Titles"
+        },
+        {
+          "description": "Same message: Tawheed",
+          "topic": "Message"
+        },
+        {
+          "description": "First: Adam, last: Muhammad",
+          "topic": "Timeline"
+        },
+        {
+          "description": "Muhammad: final messenger",
+          "topic": "Muhammad"
+        },
+        {
+          "description": "Ibrahim: friend of Allah",
+          "topic": "Ibrahim"
+        },
+        {
+          "description": "Musa: Torah, Pharaoh",
+          "topic": "Musa"
+        },
+        {
+          "description": "Isa: miracles, raised alive",
+          "topic": "Isa"
+        },
+        {
+          "description": "Believe in all prophets",
+          "topic": "Belief"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "title": "Quran: The Final Revelation",
+      "points": [
+        {
+          "description": "Final divine book",
+          "topic": "Book"
+        },
+        {
+          "description": "Revealed 23 years",
+          "topic": "Revelation"
+        },
+        {
+          "description": "114 surahs, 30 juz",
+          "topic": "Structure"
+        },
+        {
+          "description": "Preserved unchanged Arabic",
+          "topic": "Preservation"
+        },
+        {
+          "description": "Guides worship, righteous life",
+          "topic": "Guidance"
+        },
+        {
+          "description": "Recitation earns reward",
+          "topic": "Recitation"
+        },
+        {
+          "description": "Understanding and reflection",
+          "topic": "Reflection"
+        },
+        {
+          "description": "Healing for hearts",
+          "topic": "Healing"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "title": "Ramadan: The Month of Blessings",
+      "points": [
+        {
+          "description": "Ninth, holiest month",
+          "topic": "Month"
+        },
+        {
+          "description": "Fasting dawn to sunset",
+          "topic": "Fasting"
+        },
+        {
+          "description": "Self-control, empathy",
+          "topic": "Purpose"
+        },
+        {
+          "description": "Tarawih night prayers",
+          "topic": "Tarawih"
+        },
+        {
+          "description": "Complete the Quran",
+          "topic": "Quran"
+        },
+        {
+          "description": "Laylatul Qadr: thousand months",
+          "topic": "Qadr"
+        },
+        {
+          "description": "Zakat al-Fitr before Eid",
+          "topic": "Fitr"
+        },
+        {
+          "description": "I'tikaf last ten days",
+          "topic": "Itikaf"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "title": "Salah: The Pillar of Islam",
+      "points": [
+        {
+          "description": "Second pillar of faith",
+          "topic": "Pillar"
+        },
+        {
+          "description": "Five daily prayers",
+          "topic": "Prayers"
+        },
+        {
+          "description": "First deed judged",
+          "topic": "Judgment"
+        },
+        {
+          "description": "Conditions: purity, qiblah",
+          "topic": "Conditions"
+        },
+        {
+          "description": "Standing, bowing, prostration",
+          "topic": "Actions"
+        },
+        {
+          "description": "Congregation 27 times reward",
+          "topic": "Reward"
+        },
+        {
+          "description": "Prevents immorality, evil",
+          "topic": "Benefit"
+        },
+        {
+          "description": "Teach children age seven",
+          "topic": "Children"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "title": "Tawheed: The Oneness of Allah",
+      "points": [
+        {
+          "description": "Oneness in three categories",
+          "topic": "Overview"
+        },
+        {
+          "description": "Rububiyyah: sole Creator",
+          "topic": "Rububiyyah"
+        },
+        {
+          "description": "Uluhiyyah: sole worship",
+          "topic": "Uluhiyyah"
+        },
+        {
+          "description": "Asma was-Sifat: names attributes",
+          "topic": "Attributes"
+        },
+        {
+          "description": "Shirk: greatest sin",
+          "topic": "Shirk"
+        },
+        {
+          "description": "Major shirk exits faith",
+          "topic": "Major"
+        },
+        {
+          "description": "Minor shirk diminishes sincerity",
+          "topic": "Minor"
+        },
+        {
+          "description": "Amulets, charms mistakes",
+          "topic": "Mistakes"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "title": "Umrah: The Lesser Pilgrimage",
+      "points": [
+        {
+          "description": "Any time of year",
+          "topic": "Timing"
+        },
+        {
+          "description": "Forgiveness between Umrahs",
+          "topic": "Forgiveness"
+        },
+        {
+          "description": "Equal Hajj in Ramadan",
+          "topic": "Virtue"
+        },
+        {
+          "description": "Four main rituals",
+          "topic": "Rituals"
+        },
+        {
+          "description": "Ihram prescribed garments",
+          "topic": "Ihram"
+        },
+        {
+          "description": "Tawaf from Black Stone",
+          "topic": "Tawaf"
+        },
+        {
+          "description": "Sa'ee for Hajar",
+          "topic": "Sa'ee"
+        },
+        {
+          "description": "Shave or trim hair",
+          "topic": "Shaving"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "title": "Valley: Sacred Valleys",
+      "points": [
+        {
+          "description": "Valley of Tuwa: Musa",
+          "topic": "Tuwa"
+        },
+        {
+          "description": "Mina: pilgrimage, stoning",
+          "topic": "Mina"
+        },
+        {
+          "description": "Muzdalifah: rest, pebbles",
+          "topic": "Muzdalifah"
+        },
+        {
+          "description": "Arafat: supplication day",
+          "topic": "Arafat"
+        },
+        {
+          "description": "Paradise: home of peace",
+          "topic": "Paradise"
+        },
+        {
+          "description": "Yusuf thrown in valley",
+          "topic": "Yusuf"
+        },
+        {
+          "description": "Humility like valleys",
+          "topic": "Humility"
+        },
+        {
+          "description": "Patience through dark valleys",
+          "topic": "Patience"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "title": "Wudu: Purification Before Prayer",
+      "points": [
+        {
+          "description": "Washing before salah",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Key to prayer",
+          "topic": "Virtue"
+        },
+        {
+          "description": "Seven washing steps",
+          "topic": "Steps"
+        },
+        {
+          "description": "Sunnah: miswak, Bismillah",
+          "topic": "Sunnah"
+        },
+        {
+          "description": "Spiritual act, sins cleanse",
+          "topic": "Spiritual"
+        },
+        {
+          "description": "Nullifiers: bathroom, sleep",
+          "topic": "Nullifiers"
+        },
+        {
+          "description": "Renew before each prayer",
+          "topic": "Renewal"
+        },
+        {
+          "description": "Wudu before sleeping",
+          "topic": "Sleeping"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "title": "Wrong Deeds: Sins to Avoid",
+      "points": [
+        {
+          "description": "Actions displeasing Allah",
+          "topic": "Meaning"
+        },
+        {
+          "description": "Major sins list",
+          "topic": "Major"
+        },
+        {
+          "description": "Minor sins harden heart",
+          "topic": "Minor"
+        },
+        {
+          "description": "Tongue sins: gossip, lying",
+          "topic": "Tongue"
+        },
+        {
+          "description": "Heart sins: jealousy, arrogance",
+          "topic": "Heart"
+        },
+        {
+          "description": "Guard eyes, ears",
+          "topic": "Senses"
+        },
+        {
+          "description": "Four conditions repentance",
+          "topic": "Repentance"
+        },
+        {
+          "description": "Repentance like never sinned",
+          "topic": "Mercy"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "title": "Yelling: Controlling Anger and Speech",
+      "points": [
+        {
+          "description": "Yelling discouraged in Islam",
+          "topic": "Problem"
+        },
+        {
+          "description": "Sit, lie when angry",
+          "topic": "Anger"
+        },
+        {
+          "description": "Strength: self-control",
+          "topic": "Strength"
+        },
+        {
+          "description": "Seek refuge from Shaytan",
+          "topic": "Refuge"
+        },
+        {
+          "description": "Wudu cools anger",
+          "topic": "Wudu"
+        },
+        {
+          "description": "Speak softly, gently",
+          "topic": "Speech"
+        },
+        {
+          "description": "Silence saves",
+          "topic": "Silence"
+        },
+        {
+          "description": "Forgiveness over retaliation",
+          "topic": "Forgiveness"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "title": "Zakat: Purifying Wealth",
+      "points": [
+        {
+          "description": "Third pillar of Islam",
+          "topic": "Pillar"
+        },
+        {
+          "description": "2.5 percent yearly",
+          "topic": "Rate"
+        },
+        {
+          "description": "Minimum wealth one year",
+          "topic": "Minimum"
+        },
+        {
+          "description": "Eight recipient categories",
+          "topic": "Recipients"
+        },
+        {
+          "description": "Reduces poverty, purifies",
+          "topic": "Purpose"
+        },
+        {
+          "description": "Zakat al-Fitr before Eid",
+          "topic": "Fitr"
+        },
+        {
+          "description": "Voluntary charity always",
+          "topic": "Sadaqah"
+        },
+        {
+          "description": "Give secretly, sincerely",
+          "topic": "Manners"
+        }
+      ]
+    }
+  ]
+}
